@@ -1,6 +1,6 @@
 # Forensic Kinship & PI Calculator
 
-Release candidate 1.0.0-rc1 · Santi Garcia-Vallvé (Universitat Rovira i Virgili) · December 2026
+v1.0.0 · Santi Garcia-Vallvé (Universitat Rovira i Virgili) · December 2026
 
 **[Launch application](https://sgvallve.github.io/Materials4Edu/Forensic_Genetics/forensic_kinship_pi_calculator.html)**
 
@@ -22,6 +22,3 @@ The default population is based on Spanish reference data (García et al., DOI: 
 
 LR compares the probability of the genetic evidence under two hypotheses; it is not itself a probability of kinship. Combined indices assume independent loci. The model assumes Mendelian transmission, Hardy–Weinberg equilibrium, unrelated alternative individuals, and no mutations or genotyping errors. The application is intended for teaching, not operational forensic casework.
 
-## Validation
-
-See [validation report](validation_report.md). English, Catalan and Spanish are supported, but some diagnostic messages remain untranslated in this candidate.
