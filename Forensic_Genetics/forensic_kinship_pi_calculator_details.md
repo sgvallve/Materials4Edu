@@ -2,6 +2,8 @@
 
 Release candidate 1.0.0-rc1 · Santi Garcia-Vallvé (Universitat Rovira i Virgili) · December 2026
 
+**[Launch application](https://sgvallve.github.io/Materials4Edu/Forensic_Genetics/forensic_kinship_pi_calculator.html)**
+
 ## Purpose
 
 A standalone, multilingual educational application for exploring multilocus autosomal STR kinship calculations. Open the HTML file in a browser; no installation is required.
